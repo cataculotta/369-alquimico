@@ -215,9 +215,7 @@ footer .brand b{font-size:1.5rem}
   @keyframes rise{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
   @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
   @keyframes glow{0%,100%{filter:drop-shadow(0 8px 24px rgba(0,0,0,.45)) drop-shadow(0 0 0 rgba(243,210,122,0))}50%{filter:drop-shadow(0 8px 24px rgba(0,0,0,.45)) drop-shadow(0 0 22px rgba(243,210,122,.55))}}
-  @keyframes drift{from{background-position:50% 40%}to{background-position:50% 60%}}
   @keyframes spin{to{transform:rotate(45deg) scale(1.35)}}
-  .hero{animation:drift 18s ease-in-out infinite alternate}
   .hero .wrap>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
   .hero .wrap>:nth-child(2){animation-delay:.15s}
   .hero .wrap>:nth-child(3){animation-delay:.3s}
@@ -412,45 +410,45 @@ const GROUPS = { alquimicos: "Alquímicos 369", premium: "369 Premium", alquimiz
 const PRODUCTS = [
   // Alquímicos 369
   { id:"focus", g:"alquimicos", name:"Focus", ess:"Esencia de geranio", motto:"Claridad mental, equilibrio y concentración", img:"focus", formats:[RO,CR],
-    desc:"Un elixir diseñado para acompañar la claridad mental, el equilibrio y la concentración, transformando cada aplicación en una experiencia de bienestar." },
+    desc:"" },
   { id:"motivacion", g:"alquimicos", name:"Motivación", ess:"Rosa y geranio", motto:"El entusiasmo y la motivación diaria", img:"motivacion", formats:[RO,CR],
-    desc:"La rosa y su geranio activan el sistema límbico, ayudando a reducir el cortisol y a estimular el bienestar, el entusiasmo y la motivación diaria." },
+    desc:"" },
   { id:"descongestivo", g:"alquimicos", name:"Descongestivo", ess:"Esencia de tomillo", motto:"Frescura y armonía respiratoria", img:"descongestivo", formats:[RO,CR],
-    desc:"Una fórmula inspirada en la antigua alquimia. Ideal para acompañar momentos de bienestar, frescura y armonía respiratoria." },
+    desc:"" },
   { id:"calma", g:"alquimicos", name:"Calma", ess:"Lavanda y menta", motto:"Una experiencia sensorial", img:"calma", formats:[RO,CR],
-    desc:"La lavanda calma la tensión física y emocional, junto con la menta que revitaliza y previene el aletargamiento." },
+    desc:"" },
   { id:"descanso", g:"alquimicos", name:"Descanso", ess:"Laurel y rosa", motto:"Relajación y equilibrio", img:"descanso", formats:[RO,CR],
-    desc:"La esencia de laurel y sus compuestos aromáticos, junto con la delicadeza de la rosa, crean una sensación de calma y bienestar emocional." },
+    desc:"" },
   { id:"alivio", g:"alquimicos", name:"Alivio Muscular", ess:"Esencia de enebro", motto:"Aliviar la tensión y recuperar la armonía", img:"alivio", formats:[RO,CR],
-    desc:"El enebro, apreciado por sus cualidades revitalizantes, acompaña la relajación muscular. Su aroma contribuye a generar calma y distensión." },
+    desc:"" },
   { id:"protector", g:"alquimicos", name:"Protector", ess:"Lavanda, romero, laurel y rosa", motto:"Equilibrio y bienestar", img:"protector", formats:[RO,CR],
-    desc:"Una sinergia de aceites y piedras naturales que acompaña la calma y el bienestar emocional, transformando cada aplicación en un momento de relajación y equilibrio." },
+    desc:"" },
   // 369 Premium
-  { id:"arcangeles", g:"premium", name:"Los 7 Arcángeles", ess:"Rafael · Jehudiel · Miguel · Uriel · Anael · Casiel · Gabriel", img:"arcangeles",
+  { id:"arcangeles", g:"premium", name:"Los 7 Arcángeles", ess:"Para vos y tu hogar", img:"arcangeles",
     formats:[{ id:"pasta", name:"En pasta" }, { id:"difusor", name:"Difusor" }],
-    desc:"A base de crema de karité, aceite de coco y esencias botánicas. Cada esencia está asociada a la nota que conecta con la energía de cada Arcángel. En pasta para tu uso personal, y en difusor, ya que su alquimia provoca una resonancia amplificadora para tu hogar." },
+    desc:"Cada esencia conecta con la energía de un Arcángel." },
   { id:"luz", g:"premium", name:"Luz en tus Sueños", ess:"Para proteger tus sueños", img:"luz",
     formats:[{ id:"difusor", name:"Difusor" }, { id:"pasta", name:"En pasta" }, { id:"rollon", name:"Roll-on" }],
-    desc:"Diseñado para todas las personas que necesitan proteger sus sueños. Al dormir, nuestro cuerpo etérico suele viajar en diversas direcciones y no siempre tenemos la suficiente energía para proteger nuestro campo áurico." },
+    desc:"Protege tu campo áurico mientras dormís." },
   { id:"nido", g:"premium", name:"Nido", ess:"Escudo protector", img:"nido",
     formats:[{ id:"difusor", name:"Difusor" }, { id:"pasta", name:"En pasta" }, { id:"rollon", name:"Roll-on" }],
-    desc:"Diseñado en 2020, su función desde ahí ha sido ser un escudo protector. Un gran aliado a la hora de combatir larvas, bacterias, virus y más." },
+    desc:"Diseñado en 2020 como escudo protector." },
   { id:"uncion", g:"premium", name:"Unción de Rosas", ess:"Un abrazo de abrigo y bendición", motto:"Un ritual para vos", img:"uncion",
     formats:[{ id:"crema", name:"Crema" }],
-    desc:"Con base de manteca de karité, aceite de coco y esencias de rosas. Un manto de bienestar integral, no solo para tu cuerpo, sino también para tu mente y espíritu." },
+    desc:"Karité, coco y rosas para cuerpo, mente y espíritu." },
   // Alquimizhadas
   { id:"energetica", g:"alquimizhadas", name:"Salud Energética", ess:"Sesión", img:"energetica", service:true,
-    desc:"Te acompaño a través de la percepción de tu campo energético a equilibrar tu energía, encontrar los bloqueos y ayudarte a romperlos. También te entrego pautas que te permiten mantener la vibración y amplificarla." },
+    desc:"Equilibrá tu energía, encontrá los bloqueos y aprendé a sostener tu vibración." },
   { id:"proposito", g:"alquimizhadas", name:"El Propósito", ess:"12 sesiones · personalizadas o grupales", img:"proposito", service:true,
-    desc:"Sesiones enfocadas en que puedas desarrollar tu propósito, descubrir tus herramientas y avanzar en armonía hacia tu mejor versión." },
+    desc:"Descubrí tus herramientas y avanzá hacia tu mejor versión." },
   { id:"detox", g:"alquimizhadas", name:"Detox", ess:"Retiro", img:"detox", service:true, tags:["Yoga","Fitness","Pileta","Naturaleza"],
-    desc:"Un retiro para soltar lo que ya no querés, alinear tus chakras y reconectar con tu esencia." },
+    desc:"Soltá lo que ya no querés y reconectá con tu esencia." },
   { id:"eventos", g:"alquimizhadas", name:"Eventos Holísticos", ess:"Encuentros", img:"eventos", service:true, tags:["Conexión","Bienestar","Equilibrio"],
-    desc:"Espacios para reconectar con vos, explorar, aprender y compartir en armonía." },
+    desc:"Espacios para reconectar, aprender y compartir." },
   { id:"almaconalma", g:"alquimizhadas", name:"Alma con Alma", ess:"Salud holística para mascotas", img:"almaconalma", service:true,
-    desc:"Acompañamiento holístico para tu compañero de vida. Consultanos para conocer la propuesta." },
+    desc:"Acompañamiento holístico para tu compañero de vida." },
   { id:"medicinaverde", g:"alquimizhadas", name:"Medicina Verde", ess:"Madre Tierra, Madre Cielo", img:"medicinaverde", service:true,
-    desc:"La sabiduría de las plantas como camino de bienestar. Consultanos para conocer la propuesta." },
+    desc:"La sabiduría de las plantas como camino de bienestar." },
   // consultas sueltas
   { id:"combinaciones", g:"extra", name:"Combinaciones de alquímicos", img:"complementalos", service:true, label:"Quiero que me recomienden" },
   { id:"poemas", g:"extra", name:"Poemas Sagrados (Tomo 1)", img:"poemas", service:true, label:"Avisame cuando salga" },
@@ -473,6 +471,7 @@ function addLabel(p) {
 function card(p) {
   const photo = p.g === "alquimizhadas" ? "" : `<div class="ph"><img src="p/${p.img}.webp" alt="${p.name}" loading="lazy"></div>`;
   const head = `<div><h3>${p.name}</h3><div class="ess">${p.ess}</div></div>${p.motto ? `<p class="motto">${p.motto}</p>` : ""}`;
+  p = Object.assign({}, p, { desc: p.desc || "" });
   if (p.service) {
     return `<article class="card">${photo}<div class="body">${head}<p class="d">${p.desc}</p>
       ${p.tags ? `<div class="tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>` : ""}
