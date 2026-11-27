@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Alquímicos 369: esencias botánicas y piedras naturales en roll-on y crema, línea Premium y experiencias Alquimizhadas.">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<meta property="og:title" content="369 Alquímico">
+<meta property="og:image" content="img/logo.webp">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>369 Alquímico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Marcellus&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Layout: agua de portada → la línea → formatos → Alquímicos 369 → 369 Premium → Alquimizhadas (banda de bosque) → próximamente → cómo pedir; carrito lateral que arma el mensaje de WhatsApp */
+:root{
+  --bg:#eef6f8; --surface:#ffffff; --tint:#dcedf1; --ink:#12343b; --muted:#557178;
+  --line:#c6dfe4; --teal:#0e5560; --aqua:#5cc1cc; --gold:#c7962a; --gold-soft:#f3d27a;
+  --on-teal:#f2fbfc; --shadow:0 18px 40px -24px rgba(14,85,96,.45);
+  /* banda Alquimizhadas: un solo look en ambos temas */
+  --night:#14201a; --night-2:#1d2c23; --night-ink:#f1e8d2; --night-muted:#c2b69a; --night-gold:#e4bd65; --night-line:#3a4a3c;
+  --f-num:"Cormorant Garamond",Georgia,serif;
+  --f-head:"Marcellus","Cormorant Garamond",Georgia,serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gut-l:max(16px,env(safe-area-inset-left,0px)); --gut-r:max(16px,env(safe-area-inset-right,0px));
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#081d22; --surface:#0f2a31; --tint:#13343c; --ink:#e2f1f3; --muted:#9dbcc2;
+  --line:#22474f; --teal:#3aa7b3; --aqua:#6fd0da; --gold:#e8bf5a; --gold-soft:#f3d27a;
+  --on-teal:#062126; --shadow:0 18px 40px -24px rgba(0,0,0,.7); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#081d22; --surface:#0f2a31; --tint:#13343c; --ink:#e2f1f3; --muted:#9dbcc2;
+  --line:#22474f; --teal:#3aa7b3; --aqua:#6fd0da; --gold:#e8bf5a; --gold-soft:#f3d27a;
+  --on-teal:#062126; --shadow:0 18px 40px -24px rgba(0,0,0,.7); color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--surface)}
+.wrap{max-width:1160px;margin:0 auto;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+h1,h2,h3{font-family:var(--f-head);font-weight:400;text-wrap:balance;margin:0}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.eyebrow{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+section{padding-block:72px;scroll-margin-top:62px}
+
+/* header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:40px;height:auto;display:block}
+.brand b{font-family:var(--f-num);font-weight:500;font-size:1.9rem;letter-spacing:.06em;color:var(--gold);line-height:1}
+.brand span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav.links{display:flex;gap:24px;font-family:var(--f-head);font-size:.98rem;letter-spacing:.03em}
+nav.links a{color:var(--ink);text-decoration:none;opacity:.8}
+nav.links a:hover{opacity:1;color:var(--teal)}
+@media (max-width:820px){nav.links{display:none}}
+.cart-btn{display:flex;align-items:center;gap:12px;border:0;background:transparent;padding:8px 2px;font-family:var(--f-head);font-size:1.02rem;letter-spacing:.04em;line-height:1}
+.cart-btn svg{display:block;color:var(--teal)}
+.cart-btn .lbl{background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 1px no-repeat;padding-bottom:3px;transition:background-size .25s}
+.cart-btn:hover .lbl{background-size:100% 1px}
+.cart-btn .n{position:relative;display:grid;place-items:center;width:28px;height:28px;font-family:var(--f-body);font-size:.78rem;font-weight:600;font-variant-numeric:lining-nums tabular-nums;color:var(--ink)}
+.cart-btn .n::before{content:"";position:absolute;inset:5px;border:1px solid var(--gold);transform:rotate(45deg);transition:background .2s}
+.cart-btn .n.has{color:#173a40}
+.cart-btn .n.has::before{background:var(--gold-soft)}
+.cart-btn .n span{position:relative}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#f4fbfc;background:#0b3940 url(img/agua.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,35,41,.15) 0%,rgba(6,35,41,.55) 70%,rgba(6,35,41,.8) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-block:72px 64px;display:grid;gap:18px;justify-items:start}
+.hero .num{font-family:var(--f-num);font-weight:300;font-size:clamp(6rem,22vw,13rem);line-height:.85;color:#f6d46e;letter-spacing:.04em;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.hero .tag{font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:#bfe6ea}
+.hero .mark{display:flex;align-items:center;gap:clamp(12px,3vw,28px)}
+.hero .hlogo{width:clamp(84px,15vw,170px);height:auto;filter:drop-shadow(0 8px 24px rgba(0,0,0,.45))}
+.hero p.lead{max-width:38ch;font-size:1.15rem;color:#e6f5f7}
+.hero .jump{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:6px}
+.hero .jump a.sub{color:#e6f5f7;font-family:var(--f-head);text-decoration:none;background:linear-gradient(#f3d27a,#f3d27a) 0 100%/100% 1px no-repeat;padding-bottom:2px}
+
+/* botones: etiqueta de botica con esquinas biseladas */
+.btn{--cut:9px;display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;padding:14px 26px;font-family:var(--f-head);font-size:1.02rem;letter-spacing:.05em;line-height:1.2;text-decoration:none;font-variant-numeric:lining-nums;
+  clip-path:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,100% var(--cut),100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,var(--cut) 100%,0 calc(100% - var(--cut)),0 var(--cut));transition:background .2s,color .2s}
+.btn::before{content:"";width:6px;height:6px;background:currentColor;transform:rotate(45deg);flex:none;opacity:.7}
+.btn-gold{background:#f3d27a;color:#173a40}
+.btn-gold:hover{background:#f8e0a0}
+.btn-teal{background:var(--teal);color:var(--on-teal)}
+.btn-teal:hover{background:color-mix(in srgb,var(--teal) 85%,var(--ink))}
+.btn-night{background:var(--night-gold);color:var(--night)}
+.btn-night:hover{background:#efcf86}
+.link{border:0;background:transparent;padding:6px 0;font-family:var(--f-head);font-size:1rem;letter-spacing:.04em;color:var(--ink);justify-self:center;
+  background:linear-gradient(var(--gold),var(--gold)) 0 100%/100% 1px no-repeat}
+.link:hover{color:var(--teal)}
+
+/* la línea */
+.ritual .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.ritual figure{margin:0;overflow:hidden;border:8px solid var(--teal);max-width:420px;box-shadow:var(--shadow)}
+.ritual figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.ritual h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-block:10px 16px}
+.ritual p{max-width:58ch;color:var(--muted);font-size:1.05rem}
+.pillars{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);display:grid;gap:6px}
+.pillars .eyebrow{font-size:.72rem}
+.pillars ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;column-gap:14px;row-gap:2px;font-family:var(--f-num);font-style:italic;font-size:1.35rem;color:var(--ink)}
+.pillars li{display:flex;align-items:center;gap:14px}
+.pillars li+li::before{content:"";width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex:none}
+@media (max-width:780px){.ritual .wrap{grid-template-columns:1fr;gap:28px}}
+
+/* formatos */
+.formats{background:var(--tint)}
+.formats .head{display:grid;gap:8px;margin-bottom:32px}
+.formats h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
+.fmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.fmt{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:center;background:var(--surface);padding:22px}
+.fmt img{width:120px;height:140px;object-fit:contain}
+.fmt h3{font-size:1.5rem}
+.fmt .price{font-family:var(--f-num);font-size:2rem;font-weight:500;color:var(--teal);font-variant-numeric:lining-nums tabular-nums;line-height:1.1;margin-block:4px 6px}
+.fmt p{color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.fmt-grid{grid-template-columns:1fr}.fmt{grid-template-columns:90px minmax(0,1fr)}.fmt img{width:90px;height:110px}}
+
+/* encabezado de sección */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+.sec-head p{color:var(--muted);max-width:44ch}
+.premium{background:var(--tint)}
+.premium .sec-head .mark{font-family:var(--f-num);font-size:1.4rem;color:var(--gold);letter-spacing:.06em}
+
+/* tarjetas */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:960px){.grid,.grid.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid,.grid.g3{grid-template-columns:minmax(0,1fr);max-width:400px;margin-inline:auto}}
+.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);overflow:hidden;min-width:0}
+.ph{display:block;width:100%;background:var(--tint);aspect-ratio:1/1;max-width:100%;overflow:hidden}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+@media (prefers-reduced-motion:reduce){.btn,.cart-btn .lbl{transition:none}}
+.card .body{display:flex;flex-direction:column;gap:12px;padding:20px 20px 22px;flex:1}
+.card h3{font-size:1.5rem;letter-spacing:.03em}
+.card .ess{font-size:.85rem;color:var(--teal);font-weight:600}
+.card .motto{font-family:var(--f-num);font-style:italic;font-size:1.12rem;color:var(--ink);line-height:1.3}
+.card p.d{color:var(--muted);font-size:.94rem;flex:1}
+.seg{display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));border-top:1px solid var(--line)}
+.seg button{position:relative;background:transparent;border:0;padding:12px 2px 10px;display:grid;gap:1px;justify-items:center;align-content:center;min-height:48px;line-height:1.2;color:var(--muted);min-width:0}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button .fn{font-family:var(--f-head);font-size:.95rem;letter-spacing:.02em;white-space:nowrap}
+.seg button small{font-family:var(--f-num);font-size:1.15rem;font-weight:500;font-variant-numeric:lining-nums tabular-nums}
+.pq{font-family:var(--f-num);font-style:italic;font-size:1.05rem;color:var(--muted);text-align:center;margin-top:2px}
+.seg button::after{content:"";position:absolute;left:50%;bottom:-4px;width:7px;height:7px;background:var(--gold);transform:translateX(-50%) rotate(45deg) scale(0);transition:transform .2s}
+.seg button[aria-pressed="true"]{color:var(--ink)}
+.seg button[aria-pressed="true"] small{color:var(--teal)}
+.seg button[aria-pressed="true"]::after{transform:translateX(-50%) rotate(45deg) scale(1)}
+.seg button:hover{color:var(--ink)}
+.single{border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;align-items:baseline;font-family:var(--f-head)}
+.single small{font-family:var(--f-body);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card .add{width:100%;margin-top:4px}
+
+/* complementalos */
+.combo{margin-top:40px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);background:var(--surface);border:1px solid var(--line);overflow:hidden;align-items:center}
+.combo .txt{padding:36px;display:grid;gap:14px;align-content:center;justify-items:start}
+.combo h3{font-size:clamp(1.6rem,3.4vw,2.2rem)}
+.combo p{color:var(--muted);max-width:46ch}
+@media (max-width:760px){.combo{grid-template-columns:1fr}.combo .ph{max-width:400px;margin-inline:auto}.combo .txt{padding:24px}}
+
+/* Alquimizhadas */
+.alq{background:var(--night);color:var(--night-ink)}
+.alq .sec-head p{color:var(--night-muted)}
+.alq .eyebrow{color:var(--night-gold)}
+.alq .sec-head{align-items:center}
+.alq .logo{display:flex;align-items:center;gap:14px}
+.alq .logo img{width:60px;height:auto}
+.alq .logo span{font-family:var(--f-num);font-size:clamp(1.4rem,3vw,1.9rem);letter-spacing:.32em;text-transform:uppercase;color:var(--night-gold)}
+.alq .card{background:var(--night-2);border-color:var(--night-line)}
+.alq .card h3{color:var(--night-ink)}
+.alq .card .ess{color:var(--night-gold)}
+.alq .card .motto{color:var(--night-ink)}
+.alq .card p.d{color:var(--night-muted)}
+.alq .ph{background:var(--night)}
+.tags{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.8rem;color:var(--night-muted);letter-spacing:.06em}
+.tags span{display:flex;align-items:center;gap:12px}
+.tags span+span::before{content:"";width:4px;height:4px;background:var(--night-gold);transform:rotate(45deg)}
+
+/* próximamente */
+.soon{background:var(--night);color:var(--night-ink);padding-top:0}
+.soon .box{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:center;border-top:1px solid var(--night-line);padding-top:56px}
+.soon .ph{aspect-ratio:1/1;max-width:360px;background:var(--night-2)}
+.soon .txt{display:grid;gap:14px;justify-items:start}
+.soon .eyebrow{color:var(--night-gold)}
+.soon h2{font-size:clamp(2rem,5vw,3.2rem)}
+.soon .motto{font-family:var(--f-num);font-style:italic;font-size:1.4rem;color:var(--night-muted)}
+@media (max-width:760px){.soon .box{grid-template-columns:1fr;gap:24px}.soon .ph{max-width:260px}}
+
+/* cómo pedir */
+.note .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.note h3{font-size:1.2rem;margin-bottom:6px}
+.note p{color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.note .wrap{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding-block:36px;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer .brand b{font-size:1.5rem}
+.ig{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-head);font-size:1rem;letter-spacing:.03em;color:var(--ink);text-decoration:none;padding-block:6px}
+.ig svg{flex:none;color:var(--gold)}
+.ig span{background:linear-gradient(var(--gold),var(--gold)) 0 100%/100% 1px no-repeat;padding-bottom:2px}
+.ig:hover{color:var(--teal)}
+.alq .ig{color:var(--night-ink)}
+.alq .ig svg{color:var(--night-gold)}
+.alq .ig span{background-image:linear-gradient(var(--night-gold),var(--night-gold))}
+.alq .ig:hover{color:var(--night-gold)}
+.alq .sec-head .side{display:grid;gap:10px;justify-items:start;max-width:44ch}
+
+/* animaciones */
+@media (prefers-reduced-motion:no-preference){
+  @keyframes rise{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+  @keyframes glow{0%,100%{filter:drop-shadow(0 8px 24px rgba(0,0,0,.45)) drop-shadow(0 0 0 rgba(243,210,122,0))}50%{filter:drop-shadow(0 8px 24px rgba(0,0,0,.45)) drop-shadow(0 0 22px rgba(243,210,122,.55))}}
+  @keyframes drift{from{background-position:50% 40%}to{background-position:50% 60%}}
+  @keyframes spin{to{transform:rotate(45deg) scale(1.35)}}
+  .hero{animation:drift 18s ease-in-out infinite alternate}
+  .hero .wrap>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .hero .wrap>:nth-child(2){animation-delay:.15s}
+  .hero .wrap>:nth-child(3){animation-delay:.3s}
+  .hero .wrap>:nth-child(4){animation-delay:.45s}
+  .hero .hlogo{animation:float 6s ease-in-out infinite,glow 6s ease-in-out infinite}
+  .card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .ph img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .ph img{transform:scale(1.06)}
+  .pillars li+li::before{transition:transform .4s}
+  .pillars li:hover::before{transform:rotate(225deg) scale(1.4)}
+  .alq .logo img{animation:float 7s ease-in-out infinite}
+  .btn.ok::before{animation:spin .4s ease-out}
+  @supports (animation-timeline:view()){
+    .card,.fmt,.combo,.soon .box,.note .wrap>div,.ritual figure,.sec-head{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+  }
+}
+.btn.ok{background:var(--gold-soft);color:#173a40}
+.alq .btn.ok{background:#f1e8d2;color:var(--night)}
+
+/* carrito */
+.scrim{position:fixed;inset:0;background:rgba(4,20,24,.5);z-index:50}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);z-index:51;background:var(--surface);display:flex;flex-direction:column;box-shadow:-20px 0 60px -30px rgba(0,0,0,.5);
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-right:env(safe-area-inset-right,0px);transform:translateX(100%);visibility:hidden;transition:transform .28s ease,visibility 0s .28s}
+.drawer.open{transform:none;visibility:visible;transition:transform .28s ease}
+@media (prefers-reduced-motion:reduce){.drawer,.drawer.open{transition:none}}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer .dh h2{font-size:1.5rem}
+.x{border:0;background:transparent;font-size:1.6rem;line-height:1;padding:4px 8px;color:var(--muted)}
+.drawer .db{flex:1;overflow-y:auto;padding:8px 20px 20px}
+.empty{text-align:center;padding:48px 10px;color:var(--muted);display:grid;gap:14px;justify-items:center}
+.empty img{width:90px;height:auto}
+.grp{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;padding-top:18px}
+.line{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding-block:12px;border-bottom:1px solid var(--line)}
+.line .th{width:56px;height:56px;overflow:hidden;background:var(--tint)}
+.line .th img{width:100%;height:100%;object-fit:cover}
+.line .th img.lg{object-fit:contain;padding:6px}
+.line b{font-family:var(--f-head);font-weight:400;font-size:1.06rem;display:block;line-height:1.3}
+.line small{color:var(--muted)}
+.qty{display:flex;align-items:center;gap:4px;margin-top:4px}
+.qty button{width:26px;height:26px;border:0;background:transparent;line-height:1;font-size:1.1rem;color:var(--teal)}
+.qty button:hover{color:var(--ink)}
+.qty span{min-width:22px;text-align:center;font-variant-numeric:tabular-nums}
+.qty .rm{width:auto;border:0;color:var(--muted);font-size:.82rem;text-decoration:underline;margin-left:8px;padding:0}
+.line .amt{font-variant-numeric:lining-nums tabular-nums;font-weight:600;text-align:right}
+.line .amt.q{font-weight:400;font-size:.8rem;color:var(--muted)}
+.totals{display:flex;justify-content:space-between;align-items:baseline;padding-block:16px 4px}
+.totals .t{font-family:var(--f-num);font-size:2rem;font-weight:500;color:var(--teal);font-variant-numeric:lining-nums tabular-nums}
+.co{display:grid;gap:12px;margin-top:14px}
+label.f{display:grid;gap:5px;font-size:.88rem;font-weight:500}
+label.f input,label.f textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:10px 12px;width:100%}
+label.f textarea{min-height:70px;resize:vertical}
+pre#orderTxt{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);padding:12px;font-family:var(--f-body);font-size:.88rem;margin:0;max-height:240px;overflow:auto}
+.hint{font-size:.84rem;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;font-size:.9rem;z-index:80;box-shadow:var(--shadow);max-width:calc(100% - 32px)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.webp" alt=""><b>369</b><span>Alquímico</span></a>
+    <nav class="links"><a href="#alquimicos">Alquímicos</a><a href="#premium">Premium</a><a href="#alquimizhadas">Alquimizhadas</a></nav>
+    <button class="cart-btn" id="openCart" aria-label="Abrir carrito">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="lbl">Carrito</span><span class="n" id="cartBadge"><span id="cartCount">0</span></span>
+    </button>
+  </div>
+</header>
+
+<div class="hero" id="inicio">
+  <div class="wrap">
+    <span class="tag">Alquímico · 100% natural</span>
+    <div class="mark"><img class="hlogo" src="img/logo.webp" alt="Logo 369: mujer alada con alas de mariposa"><div class="num" aria-label="369">369</div></div>
+    <p class="lead">Esencias botánicas y piedras naturales, la línea Premium para vos y tu hogar, y las experiencias holísticas de Alquimizhadas.</p>
+    <div class="jump"><a class="btn btn-gold" href="#alquimicos">Ver los alquímicos</a><a class="sub" href="#alquimizhadas">Sesiones y experiencias</a></div>
+  </div>
+</div>
+
+<section class="ritual" id="ritual">
+  <div class="wrap">
+    <figure><img src="img/ritual.jpg" alt="Crema 369 rodeada de turquesas"></figure>
+    <div>
+      <span class="eyebrow">La línea</span>
+      <h2>Botánica y mineral en cada aplicación</h2>
+      <p>Estos productos combinan una selección de esencias botánicas y piedras naturales cuidadosamente seleccionadas. La sinergia de estas esencias crea una experiencia sensorial que los convierte en un potente aliado para la salud.</p>
+      <div class="pillars"><span class="eyebrow">Esencias</span><ul><li>Geranio</li><li>Rosa</li><li>Tomillo</li><li>Lavanda y menta</li><li>Laurel</li><li>Enebro</li><li>Romero</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="formats" id="formatos">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Formatos</span><h2>Cada alquímico, en dos presentaciones</h2></div>
+    <div class="fmt-grid">
+      <div class="fmt"><img src="img/rollon.webp" alt="Roll-on 369 con piedras"><div><h3>Roll-on</h3><div class="price">$27.000</div><p>Frasco de vidrio con piedras dentro. Para llevar encima y aplicar en muñecas, sienes o cuello.</p></div></div>
+      <div class="fmt"><img src="img/crema.webp" alt="Crema 369 en frasco ámbar"><div><h3>Crema</h3><div class="price">$35.000</div><p>Frasco ámbar coronado con piedras. Para masajear sobre la piel como ritual de cuidado.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="alquimicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Alquímicos 369</span><h2>Siete sinergias</h2></div>
+      <p>Elegí roll-on o crema y sumalo al carrito.</p>
+    </div>
+    <div class="grid" id="g-alquimicos"></div>
+  </div>
+</section>
+
+<section class="premium" id="premium">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Línea Premium</span><h2><span class="mark">369</span> Premium</h2></div>
+      <p>Alquímicos para tu uso personal y para tu hogar, en pasta, roll-on y difusor.</p>
+    </div>
+    <div class="grid" id="g-premium"></div>
+    <div class="combo">
+      <div class="ph"><img src="p/complementalos.webp" alt="Difusor, crema y purificador 369" loading="lazy"></div>
+      <div class="txt">
+        <span class="eyebrow">Complementalos</span>
+        <h3>Hay alquímicos que logran grandes asociaciones</h3>
+        <p>Se complementan logrando un puente de alto espectro y resonancia. Contanos qué estás buscando y te recomendamos la combinación.</p>
+        <button class="btn btn-teal" type="button" data-add="combinaciones">Consultar combinaciones</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alq" id="alquimizhadas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div style="display:grid;gap:8px">
+        <div class="logo"><img src="img/logo.webp" alt=""><span>Alquimizhadas</span></div>
+        <h2 style="font-size:clamp(1.7rem,3.6vw,2.4rem)">Sesiones, retiros y experiencias</h2>
+      </div>
+      <div class="side">
+        <p>Sumá a tu consulta lo que te interese y te contamos fechas, modalidad y valores por WhatsApp.</p>
+        <a class="ig" href="https://www.instagram.com/alquimizhadas/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Seguinos en @alquimizhadas</span></a>
+      </div>
+    </div>
+    <div class="grid g3" id="g-alquimizhadas"></div>
+  </div>
+</section>
+
+<section class="soon" id="proximamente">
+  <div class="wrap">
+    <div class="box">
+      <div class="ph"><img src="p/poemas.webp" alt="Libro Poemas Sagrados" loading="lazy"></div>
+      <div class="txt">
+        <span class="eyebrow">Próximamente · Tomo 1</span>
+        <h2>Poemas Sagrados</h2>
+        <p class="motto">Detente, respira y escucha… el Cielo te habla.</p>
+        <button class="btn btn-night" type="button" data-add="poemas">Avisame cuando salga</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="note">
+  <div class="wrap">
+    <div><h3>Elegí</h3><p>Sumá al carrito los alquímicos que te interesan y las sesiones o experiencias que quieras consultar.</p></div>
+    <div><h3>Enviá</h3><p>Con un toque se abre WhatsApp con tu selección ya escrita.</p></div>
+    <div><h3>Coordinamos</h3><p>Te respondemos por WhatsApp para confirmar disponibilidad, pago y entrega.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.webp" alt=""><b>369</b><span>Alquímico</span></a>
+    <a class="ig" href="https://www.instagram.com/alquimizhadas/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>@alquimizhadas</span></a>
+    <span>Productos y prácticas de bienestar. No reemplazan tratamientos médicos.</span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Carrito">
+  <div class="dh"><h2>Tu selección</h2><button class="x" id="closeCart" aria-label="Cerrar carrito">×</button></div>
+  <div class="db" id="drawerBody"></div>
+</aside>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+// Número de WhatsApp del negocio, con código de país y sin "+" ni espacios. Ej: 5491122334455
+const WHATSAPP = "5491132007306";
+
+const RO = { id: "rollon", name: "Roll-on", price: 27000 };
+const CR = { id: "crema", name: "Crema", price: 35000 };
+const GROUPS = { alquimicos: "Alquímicos 369", premium: "369 Premium", alquimizhadas: "Alquimizhadas", extra: "Consultas" };
+
+const PRODUCTS = [
+  // Alquímicos 369
+  { id:"focus", g:"alquimicos", name:"Focus", ess:"Esencia de geranio", motto:"Claridad mental, equilibrio y concentración", img:"focus", formats:[RO,CR],
+    desc:"Un elixir diseñado para acompañar la claridad mental, el equilibrio y la concentración, transformando cada aplicación en una experiencia de bienestar." },
+  { id:"motivacion", g:"alquimicos", name:"Motivación", ess:"Rosa y geranio", motto:"El entusiasmo y la motivación diaria", img:"motivacion", formats:[RO,CR],
+    desc:"La rosa y su geranio activan el sistema límbico, ayudando a reducir el cortisol y a estimular el bienestar, el entusiasmo y la motivación diaria." },
+  { id:"descongestivo", g:"alquimicos", name:"Descongestivo", ess:"Esencia de tomillo", motto:"Frescura y armonía respiratoria", img:"descongestivo", formats:[RO,CR],
+    desc:"Una fórmula inspirada en la antigua alquimia. Ideal para acompañar momentos de bienestar, frescura y armonía respiratoria." },
+  { id:"calma", g:"alquimicos", name:"Calma", ess:"Lavanda y menta", motto:"Una experiencia sensorial", img:"calma", formats:[RO,CR],
+    desc:"La lavanda calma la tensión física y emocional, junto con la menta que revitaliza y previene el aletargamiento." },
+  { id:"descanso", g:"alquimicos", name:"Descanso", ess:"Laurel y rosa", motto:"Relajación y equilibrio", img:"descanso", formats:[RO,CR],
+    desc:"La esencia de laurel y sus compuestos aromáticos, junto con la delicadeza de la rosa, crean una sensación de calma y bienestar emocional." },
+  { id:"alivio", g:"alquimicos", name:"Alivio Muscular", ess:"Esencia de enebro", motto:"Aliviar la tensión y recuperar la armonía", img:"alivio", formats:[RO,CR],
+    desc:"El enebro, apreciado por sus cualidades revitalizantes, acompaña la relajación muscular. Su aroma contribuye a generar calma y distensión." },
+  { id:"protector", g:"alquimicos", name:"Protector", ess:"Lavanda, romero, laurel y rosa", motto:"Equilibrio y bienestar", img:"protector", formats:[RO,CR],
+    desc:"Una sinergia de aceites y piedras naturales que acompaña la calma y el bienestar emocional, transformando cada aplicación en un momento de relajación y equilibrio." },
+  // 369 Premium
+  { id:"arcangeles", g:"premium", name:"Los 7 Arcángeles", ess:"Rafael · Jehudiel · Miguel · Uriel · Anael · Casiel · Gabriel", img:"arcangeles",
+    formats:[{ id:"pasta", name:"En pasta" }, { id:"difusor", name:"Difusor" }],
+    desc:"A base de crema de karité, aceite de coco y esencias botánicas. Cada esencia está asociada a la nota que conecta con la energía de cada Arcángel. En pasta para tu uso personal, y en difusor, ya que su alquimia provoca una resonancia amplificadora para tu hogar." },
+  { id:"luz", g:"premium", name:"Luz en tus Sueños", ess:"Para proteger tus sueños", img:"luz",
+    formats:[{ id:"difusor", name:"Difusor" }, { id:"pasta", name:"En pasta" }, { id:"rollon", name:"Roll-on" }],
+    desc:"Diseñado para todas las personas que necesitan proteger sus sueños. Al dormir, nuestro cuerpo etérico suele viajar en diversas direcciones y no siempre tenemos la suficiente energía para proteger nuestro campo áurico." },
+  { id:"nido", g:"premium", name:"Nido", ess:"Escudo protector", img:"nido",
+    formats:[{ id:"difusor", name:"Difusor" }, { id:"pasta", name:"En pasta" }, { id:"rollon", name:"Roll-on" }],
+    desc:"Diseñado en 2020, su función desde ahí ha sido ser un escudo protector. Un gran aliado a la hora de combatir larvas, bacterias, virus y más." },
+  { id:"uncion", g:"premium", name:"Unción de Rosas", ess:"Un abrazo de abrigo y bendición", motto:"Un ritual para vos", img:"uncion",
+    formats:[{ id:"crema", name:"Crema" }],
+    desc:"Con base de manteca de karité, aceite de coco y esencias de rosas. Un manto de bienestar integral, no solo para tu cuerpo, sino también para tu mente y espíritu." },
+  // Alquimizhadas
+  { id:"energetica", g:"alquimizhadas", name:"Salud Energética", ess:"Sesión", img:"energetica", service:true,
+    desc:"Te acompaño a través de la percepción de tu campo energético a equilibrar tu energía, encontrar los bloqueos y ayudarte a romperlos. También te entrego pautas que te permiten mantener la vibración y amplificarla." },
+  { id:"proposito", g:"alquimizhadas", name:"El Propósito", ess:"12 sesiones · personalizadas o grupales", img:"proposito", service:true,
+    desc:"Sesiones enfocadas en que puedas desarrollar tu propósito, descubrir tus herramientas y avanzar en armonía hacia tu mejor versión." },
+  { id:"detox", g:"alquimizhadas", name:"Detox", ess:"Retiro", img:"detox", service:true, tags:["Yoga","Fitness","Pileta","Naturaleza"],
+    desc:"Un retiro para soltar lo que ya no querés, alinear tus chakras y reconectar con tu esencia." },
+  { id:"eventos", g:"alquimizhadas", name:"Eventos Holísticos", ess:"Encuentros", img:"eventos", service:true, tags:["Conexión","Bienestar","Equilibrio"],
+    desc:"Espacios para reconectar con vos, explorar, aprender y compartir en armonía." },
+  { id:"almaconalma", g:"alquimizhadas", name:"Alma con Alma", ess:"Salud holística para mascotas", img:"almaconalma", service:true,
+    desc:"Acompañamiento holístico para tu compañero de vida. Consultanos para conocer la propuesta." },
+  { id:"medicinaverde", g:"alquimizhadas", name:"Medicina Verde", ess:"Madre Tierra, Madre Cielo", img:"medicinaverde", service:true,
+    desc:"La sabiduría de las plantas como camino de bienestar. Consultanos para conocer la propuesta." },
+  // consultas sueltas
+  { id:"combinaciones", g:"extra", name:"Combinaciones de alquímicos", img:"complementalos", service:true, label:"Quiero que me recomienden" },
+  { id:"poemas", g:"extra", name:"Poemas Sagrados (Tomo 1)", img:"poemas", service:true, label:"Avisame cuando salga" },
+];
+const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+const money = n => "$" + n.toLocaleString("es-AR");
+const fmtOf = (p, fid) => p.formats?.find(f => f.id === fid);
+
+// estado
+let cart = [];       // {id, fmt, qty}
+const choice = {};
+try { cart = JSON.parse(localStorage.getItem("369-cart-v2") || "[]").filter(l => byId[l.id] && (byId[l.id].service || fmtOf(byId[l.id], l.fmt))); } catch (e) { cart = []; }
+const save = () => { try { localStorage.setItem("369-cart-v2", JSON.stringify(cart)); } catch (e) {} };
+
+// tarjetas
+function addLabel(p) {
+  const f = fmtOf(p, choice[p.id]);
+  return `Agregar ${f.name}${f.price ? " · " + money(f.price) : ""}`;
+}
+function card(p) {
+  const photo = p.g === "alquimizhadas" ? "" : `<div class="ph"><img src="p/${p.img}.webp" alt="${p.name}" loading="lazy"></div>`;
+  const head = `<div><h3>${p.name}</h3><div class="ess">${p.ess}</div></div>${p.motto ? `<p class="motto">${p.motto}</p>` : ""}`;
+  if (p.service) {
+    return `<article class="card">${photo}<div class="body">${head}<p class="d">${p.desc}</p>
+      ${p.tags ? `<div class="tags">${p.tags.map(t => `<span>${t}</span>`).join("")}</div>` : ""}
+      <button class="btn btn-night add" type="button" data-add="${p.id}">Sumar a mi consulta</button></div></article>`;
+  }
+  choice[p.id] = p.formats[0].id;
+  const priced = p.formats.some(f => f.price);
+  const sel = `<div class="seg" role="group" aria-label="Formato de ${p.name}" style="--n:${p.formats.length}">${p.formats.map((f, i) =>
+        `<button type="button" data-p="${p.id}" data-f="${f.id}" aria-pressed="${i === 0}"><span class="fn">${f.name}</span>${f.price ? `<small>${money(f.price)}</small>` : ""}</button>`).join("")}</div>`
+    + (priced ? "" : `<p class="pq">Precio a consultar</p>`);
+  return `<article class="card">${photo}<div class="body">${head}<p class="d">${p.desc}</p>${sel}
+    <button class="btn btn-teal add" type="button" data-add="${p.id}">${addLabel(p)}</button></div></article>`;
+}
+["alquimicos", "premium", "alquimizhadas"].forEach(g => {
+  document.getElementById("g-" + g).innerHTML = PRODUCTS.filter(p => p.g === g).map(card).join("");
+});
+
+document.addEventListener("click", e => {
+  const s = e.target.closest(".seg button");
+  if (s) {
+    const id = s.dataset.p; choice[id] = s.dataset.f;
+    s.parentElement.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b === s));
+    document.querySelector(`.card [data-add="${id}"]`).textContent = addLabel(byId[id]);
+    return;
+  }
+  const a = e.target.closest("[data-add]");
+  if (a && !a.closest("#drawer")) { add(a.dataset.add); flash(a); }
+});
+
+function flash(btn) {
+  if (btn.classList.contains("ok")) return;
+  const prev = btn.textContent;
+  btn.classList.add("ok");
+  btn.textContent = byId[btn.dataset.add].service ? "Sumado a tu consulta" : "Agregado al carrito";
+  setTimeout(() => {
+    btn.classList.remove("ok");
+    const p = byId[btn.dataset.add];
+    btn.textContent = !p.service && btn.closest(".card") ? addLabel(p) : prev;
+  }, 1300);
+}
+
+function add(id) {
+  const p = byId[id];
+  if (p.service) {
+    if (cart.some(l => l.id === id)) { toast(`${p.name} ya está en tu consulta`); return; }
+    cart.push({ id, fmt: null, qty: 1 });
+    toast(`${p.name} sumado a tu consulta`);
+  } else {
+    const fmt = choice[id];
+    const l = cart.find(x => x.id === id && x.fmt === fmt);
+    l ? l.qty++ : cart.push({ id, fmt, qty: 1 });
+    toast(`${p.name} ${fmtOf(p, fmt).name} agregado`);
+  }
+  save(); renderCount(); bump();
+}
+
+// carrito
+const drawer = document.getElementById("drawer"), scrim = document.getElementById("scrim"), body = document.getElementById("drawerBody");
+const linePrice = l => { const f = fmtOf(byId[l.id], l.fmt); return f && f.price ? f.price * l.qty : null; };
+const total = () => cart.reduce((s, l) => s + (linePrice(l) || 0), 0);
+const units = () => cart.reduce((s, l) => s + l.qty, 0);
+const pending = () => cart.some(l => linePrice(l) === null);
+function renderCount() { document.getElementById("cartCount").textContent = units(); document.getElementById("cartBadge").classList.toggle("has", units() > 0); if (drawer.classList.contains("open")) renderCart(); }
+function bump() { document.getElementById("cartBadge").animate?.([{ transform: "scale(1.35)" }, { transform: "scale(1)" }], { duration: 260 }); }
+
+let form = { name: "", notes: "" };
+try { const f = JSON.parse(localStorage.getItem("369-form") || "{}"); form = { name: f.name || "", notes: f.notes || "" }; } catch (e) {}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function renderCart() {
+  if (!cart.length) {
+    body.innerHTML = `<div class="empty"><img src="img/logo.webp" alt=""><p>Tu carrito está vacío.<br>Elegí un alquímico o una experiencia para empezar.</p><button class="link" type="button" data-close>Ver el catálogo</button></div>`;
+    return;
+  }
+  let html = "";
+  Object.keys(GROUPS).forEach(g => {
+    const rows = cart.map((l, i) => [l, i]).filter(([l]) => byId[l.id].g === g);
+    if (!rows.length) return;
+    html += `<div class="grp">${GROUPS[g]}</div>`;
+    html += rows.map(([l, i]) => {
+      const p = byId[l.id], f = fmtOf(p, l.fmt), lp = linePrice(l);
+      const sub = p.service ? (p.label || "Quiero más información") : `${f.name}${f.price ? " · " + money(f.price) : ""}`;
+      const ctl = p.service
+        ? `<div class="qty"><button type="button" class="rm" data-rm="${i}" style="margin-left:0">Quitar</button></div>`
+        : `<div class="qty"><button type="button" data-dec="${i}" aria-label="Restar uno">−</button><span>${l.qty}</span><button type="button" data-inc="${i}" aria-label="Sumar uno">+</button><button type="button" class="rm" data-rm="${i}">Quitar</button></div>`;
+      const thumb = p.g === "alquimizhadas" ? `<img class="lg" src="img/logo.webp" alt="">` : `<img src="p/${p.img}.webp" alt="">`;
+      return `<div class="line"><div class="th">${thumb}</div>
+        <div><b>${p.name}</b><small>${sub}</small>${ctl}</div>
+        <div class="amt${lp === null ? " q" : ""}">${lp === null ? (p.service ? "" : "A consultar") : money(lp)}</div></div>`;
+    }).join("");
+  });
+  const t = total();
+  html += t ? `<div class="totals"><span>Total con precio</span><span class="t">${money(t)}</span></div>` : "";
+  html += pending() ? `<p class="hint">Los productos y servicios sin precio te los cotizamos por WhatsApp.</p>` : "";
+  html += `<div class="co">
+      <label class="f">Tu nombre (opcional)<input id="f-name" autocomplete="name" value="${esc(form.name)}"></label>
+      <label class="f">Mensaje (opcional)<textarea id="f-notes" placeholder="Ej: ¿hacen envíos a Rosario?">${esc(form.notes)}</textarea></label>
+      <a class="btn btn-teal" id="sendWa" href="${waLink()}" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <div style="display:flex;justify-content:center;gap:28px"><button class="link" type="button" id="copy">Copiar selección</button><button class="link" type="button" id="clear">Vaciar carrito</button></div>
+      <pre id="orderTxt" hidden></pre>
+    </div>`;
+  body.innerHTML = html;
+}
+
+function orderText() {
+  let out = `Hola 369!${form.name ? " Soy " + form.name + "." : ""} Me interesa:`;
+  Object.keys(GROUPS).forEach(g => {
+    const rows = cart.filter(l => byId[l.id].g === g);
+    if (!rows.length) return;
+    out += `\n\n*${GROUPS[g]}*\n` + rows.map(l => {
+      const p = byId[l.id], f = fmtOf(p, l.fmt), lp = linePrice(l);
+      if (p.service) return `• ${p.name}: ${(p.label || "quiero más información").toLowerCase()}`;
+      return `• ${l.qty} × ${p.name} (${f.name}) – ${lp === null ? "precio a consultar" : money(lp)}`;
+    }).join("\n");
+  });
+  if (total()) out += `\n\nTotal con precio: ${money(total())}`;
+  if (form.notes) out += `\n\n${form.notes}`;
+  return out;
+}
+function waLink() { return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(orderText())}`; }
+function readForm() {
+  const v = id => (document.getElementById(id)?.value || "").trim();
+  form = { name: v("f-name"), notes: v("f-notes") };
+  try { localStorage.setItem("369-form", JSON.stringify(form)); } catch (e) {}
+  const a = document.getElementById("sendWa"); if (a) a.href = waLink();
+}
+
+body.addEventListener("click", e => {
+  const t = e.target;
+  if (t.closest("[data-close]")) return closeCart();
+  const i = t.dataset.inc ?? t.dataset.dec ?? t.dataset.rm;
+  if (i !== undefined) {
+    readForm();
+    const l = cart[+i];
+    if (t.dataset.inc !== undefined) l.qty++;
+    else if (t.dataset.dec !== undefined) l.qty > 1 ? l.qty-- : cart.splice(+i, 1);
+    else cart.splice(+i, 1);
+    save(); renderCount(); return;
+  }
+  if (t.id === "clear") { cart = []; save(); renderCount(); toast("Carrito vacío"); return; }
+  if (t.id === "copy") {
+    const txt = orderText();
+    const sel = () => { const pre = document.getElementById("orderTxt"); pre.textContent = txt; pre.hidden = false; const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+    try { navigator.clipboard.writeText(txt).then(() => toast("Selección copiada"), () => { sel(); toast("Seleccionado: copialo con Ctrl+C"); }); }
+    catch (err) { sel(); toast("Seleccionado: copialo con Ctrl+C"); }
+  }
+});
+body.addEventListener("input", readForm);
+
+function openCart() { renderCart(); scrim.hidden = false; drawer.classList.add("open"); document.getElementById("closeCart").focus(); }
+function closeCart() { drawer.classList.remove("open"); scrim.hidden = true; }
+document.getElementById("openCart").onclick = openCart;
+document.getElementById("closeCart").onclick = closeCart;
+scrim.onclick = closeCart;
+addEventListener("keydown", e => { if (e.key === "Escape" && drawer.classList.contains("open")) closeCart(); });
+
+let tt;
+function toast(msg) { const el = document.getElementById("toast"); el.textContent = msg; el.hidden = false; clearTimeout(tt); tt = setTimeout(() => el.hidden = true, 2200); }
+
+renderCount();
+</script>
+
+</body></html>
